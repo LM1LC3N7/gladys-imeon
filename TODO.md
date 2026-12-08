@@ -41,7 +41,7 @@
 
 ## Decisions
 
-- 2026-12-08 — Logo: forbidden; https://imeon-energy.com/mentions-legales/ (Propriété intellectuelle) lists the logos among the elements of the site that are the exclusive property of IMEON ENERGY and whose reproduction is strictly forbidden without its express written agreement; no logo, notice kept; holder read in the same page: IMEON ENERGY.
+- 2026-12-08 — Logo: permitted (corrected the same day, first read as forbidden); header logo of https://imeon-energy.com/ (https://imeon-energy.com/wp-content/uploads/cropped-LOGO-SLOGAN-BLEU-NOIR-FAVICON.png, 1238x198, copied as is to assets/logo.png); https://imeon-energy.com/mentions-legales/ (Propriété intellectuelle) is a general ban on reproducing the site content, which lists logos among its elements, not a clause aimed at the marks; no brand or press page found; holder read in the same page: IMEON ENERGY.
 
 - **Versions**: 0.1.0 set once by hand when leaving the template (package,
   lock file, manifest, image tag `ghcr.io/lm1lc3n7/gladys-imeon:0.1.0`), as for
