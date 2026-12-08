@@ -189,3 +189,5 @@ Tout reste sur votre réseau local : l'intégration ne parle qu'à l'onduleur.
 Le dossier `/data` de l'intégration ne garde que le numéro de série, l'état
 des index et des gardes, et les pauses en cours : jamais le mot de passe ni le
 cookie de session.
+
+IMEON et son logo sont des marques d'IMEON ENERGY. Cette intégration est non officielle, sans lien avec IMEON ENERGY ni approuvée par IMEON ENERGY.

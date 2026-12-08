@@ -181,3 +181,5 @@ Everything stays on your local network: the integration only talks to the
 inverter. The `/data` folder of the integration only keeps the serial, the
 state of the indexes and guards, and the pauses running: never the password
 nor the session cookie.
+
+IMEON and its logo are trademarks of IMEON ENERGY. This integration is unofficial and is not affiliated with, endorsed or sponsored by IMEON ENERGY.

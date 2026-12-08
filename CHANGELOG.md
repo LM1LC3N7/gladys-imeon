@@ -8,6 +8,10 @@ Describe each change under `## [Unreleased]` as you make it. The Release
 workflow moves that section under the version it ships, and the section becomes
 the notes of the version's GitHub Release.
 
+### Changed
+
+- Trademark notice for IMEON (no logo on the cover: reproducing the logos of the site needs the written consent of IMEON ENERGY)
+
 ## [Unreleased]
 
 ## [0.1.4] - 2026-12-03

@@ -47,3 +47,5 @@ decisions and what is left to check on a real inverter.
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+IMEON and its logo are trademarks of IMEON ENERGY. This integration is unofficial and is not affiliated with, endorsed or sponsored by IMEON ENERGY.

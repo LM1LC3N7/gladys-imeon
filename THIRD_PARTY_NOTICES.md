@@ -60,3 +60,5 @@ a parameter here), the `/data` store (`src/store.js`) and the address parser
 (`src/config.js`) come from the sibling integration
 [gladys-p1-monitor](https://github.com/LM1LC3N7/gladys-p1-monitor), same
 project, Apache-2.0.
+
+IMEON and its logo are trademarks of IMEON ENERGY. This integration is unofficial and is not affiliated with, endorsed or sponsored by IMEON ENERGY.
